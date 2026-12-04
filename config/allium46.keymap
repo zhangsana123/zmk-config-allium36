@@ -52,12 +52,12 @@
         lower_layer {
             display-name = "Lower";
 // ---------------------------------------------------------------------------------------------
-// | BTCLR| BT1 | BT2 | BT3  | BT4  | BT5  |                   |      |       |       |      |       |       |
+// | BTCLR| BT1 | BT2 | BT3  | BT4  | BT5  |            |     EP ON |   EP OFF    |    EP TOG   |      |       |       |
 // | COPY |  1  |  2  |  3   |  4   |  5   |                   |  6   |  7    |  8    |  9   |   0   |  BSPC  |
 // | CTRL |  F1 |  F2 |  F3  |  F4  |  F5  | UNDO   |  | REDO  |  F6  |  F7   |  F8   |  F9  |  F10  | CTRL  |
 //                     | WIN  | ALT  | SHFT | LOWER |  | RAISE | SPACE| ALT   | WIN   |
             bindings = <
-&bt BT_CLR_ALL &bt BT_SEL 0 &bt BT_SEL 1 &bt BT_SEL 2 &bt BT_SEL 3 &bt BT_SEL 4   &trans &trans &trans &trans &trans &trans
+&bt BT_CLR_ALL &bt BT_SEL 0 &bt BT_SEL 1 &bt BT_SEL 2 &bt BT_SEL 3 &bt BT_SEL 4   &ext_power EP_ON &ext_power EP_OFF &ext_power EP_TOG &trans &trans &trans
 &kp LC(C)  &kp N1 &kp N2 &kp N3 &kp N4 &kp N5                            &kp N6   &kp N7    &kp N8  &kp N9   &kp N0    &kp BSPC
 &kp LCTRL &kp F1 &kp F2 &kp F3 &kp F4 &kp F5  &kp LC(Z) &kp LC(Y)        &kp F6   &kp F7    &kp F8  &kp F9   &kp F10   &kp RCTRL
                      &kp LGUI &kp LALT &sk LSHFT &mo 1  &mo 2  &kp SPACE &kp RALT &kp RGUI
